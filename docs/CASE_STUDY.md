@@ -24,7 +24,7 @@ The company does not expect HR to deliver this result alone. It expects HR to es
 
 ## 2. Musa’s Professional Position
 
-Musa enters the case with five years of HR experience spanning talent acquisition, onboarding, employee communication, documentation, performance tracking, learning coordination, workforce reporting and people analytics.
+Musa, the case's fictional protagonist, enters with five years of HR experience spanning talent acquisition, onboarding, employee communication, documentation, performance tracking, learning coordination, workforce reporting and people analytics.
 
 His formal starting title is:
 
