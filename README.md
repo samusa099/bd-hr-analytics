@@ -17,6 +17,8 @@
   <img src="https://img.shields.io/badge/SQLite-DBeaver-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite and DBeaver" />
 </p>
 
+> **Built by Musa (Senior HR Associate, YSSE).** I wrote the KAS Ltd. case, built the SQLite model and designed the 7-page Power BI decision model.
+
 ---
 
 ## Executive Overview
@@ -25,7 +27,7 @@
 
 Commercial growth has outpaced the maturity of the company’s people and operating systems. Overtime dependence, specialist-skill shortages, machine downtime, inconsistent supervisor capability, buyer changes, data-quality weaknesses and cross-functional accountability gaps now affect delivery reliability, quality, cost, employee trust and reputation.
 
-The case follows **Musa**, an HR professional with five years of experience, as he progresses from:
+The case follows a fictional HR professional, written as **Musa** for this case only, who has five years of experience. The character's career is invented and is not the author's own record. The case traces his progress from:
 
 ```text
 Senior Executive — HR & People Analytics
