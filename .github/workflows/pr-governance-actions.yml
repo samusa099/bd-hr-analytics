@@ -71,7 +71,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: {fetch-depth: 0, persist-credentials: false}
       - name: Diff Calculator Action
-        uses: themoin/diff-calculator@c8659ef8d22c547fc3b16984a8a39fba63657088 # v0.2.3
+        uses: themoin/diff-calculator@9eca6ae069f70ab77bebd80bb3426303b0c66a3e # v0.2.4
         with: {source: "${{ github.event.pull_request.head.sha }}", target: "${{ github.event.pull_request.base.sha }}", ignore-deletion: "false", ignore-whitespace: "false", verbose: "true"}
 
   limit-size:
